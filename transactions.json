@@ -1,0 +1,152 @@
+[
+  {
+    "timestamp": "2025-12-10T20:10:10.625896",
+    "category": "transport",
+    "amount": 928.57
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.626279",
+    "category": "transport",
+    "amount": 358.51
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.626595",
+    "category": "shopping",
+    "amount": 884.45
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.626903",
+    "category": "entertainment",
+    "amount": 574.01
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.627210",
+    "category": "utilities",
+    "amount": 246.05
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.627518",
+    "category": "shopping",
+    "amount": 180.45
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.627826",
+    "category": "utilities",
+    "amount": 804.18
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.628149",
+    "category": "entertainment",
+    "amount": 780.57
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.628472",
+    "category": "transport",
+    "amount": 519.79
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.628797",
+    "category": "entertainment",
+    "amount": 290.29
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.629464",
+    "category": "transport",
+    "amount": 740.97
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.629801",
+    "category": "utilities",
+    "amount": 807.09
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.630126",
+    "category": "transport",
+    "amount": 154.93
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.630451",
+    "category": "utilities",
+    "amount": 609.26
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.630777",
+    "category": "transport",
+    "amount": 228.49
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.631102",
+    "category": "entertainment",
+    "amount": 812.58
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.631409",
+    "category": "entertainment",
+    "amount": 96.41
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.631725",
+    "category": "transport",
+    "amount": 690.84
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.632049",
+    "category": "transport",
+    "amount": 332.22
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.632370",
+    "category": "shopping",
+    "amount": 568.72
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.632963",
+    "category": "shopping",
+    "amount": 804.67
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.633296",
+    "category": "transport",
+    "amount": 941.15
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.633620",
+    "category": "utilities",
+    "amount": 514.43
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.633942",
+    "category": "transport",
+    "amount": 86.34
+  },
+  {
+    "timestamp": "2025-12-10T20:10:10.634264",
+    "category": "food",
+    "amount": 442.1
+  },
+  {
+    "timestamp": "2025-12-10T20:17:08.201164",
+    "category": "shopping",
+    "amount": 761.91
+  },
+  {
+    "timestamp": "2025-12-10T20:17:08.201201",
+    "category": "transport",
+    "amount": 530.38
+  },
+  {
+    "timestamp": "2025-12-10T20:17:08.201220",
+    "category": "healthcare",
+    "amount": 941.45
+  },
+  {
+    "timestamp": "2025-12-10T20:17:08.201237",
+    "category": "entertainment",
+    "amount": 414.38
+  },
+  {
+    "timestamp": "2025-12-10T20:17:08.201252",
+    "category": "food",
+    "amount": 291.27
+  }
+]
